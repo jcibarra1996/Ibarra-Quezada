@@ -47,20 +47,21 @@
 <body>
 
 <div class="mobile-overlay" id="mobileOverlay" onclick="closeMobileNav()"></div>
-<div class="mobile-nav" id="mobileNav">
-  <button class="mobile-nav-close" onclick="closeMobileNav()">✕</button>
-  <a href="/#servicios" onclick="closeMobileNav()">Servicios</a>
-  <a href="/areas-de-practica/" onclick="closeMobileNav()">Áreas</a>
-  <a href="/#nosotros" onclick="closeMobileNav()">Firma</a>
-  <a href="/#contacto" onclick="closeMobileNav()" style="color:var(--dorado-palo);margin-top:20px">Contáctenos →</a>
+<div class="mobile-nav" id="mobileNav" aria-label="Menú">
+  <button class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Cerrar menú">✕</button>
+  <a href="/#nosotros" onclick="closeMobileNav()">La firma</a>
+  <a href="/areas-de-practica/" onclick="closeMobileNav()">Áreas de práctica</a>
+  <a href="/#metodologia" onclick="closeMobileNav()">Método IQ</a>
+  <a href="/#socio" onclick="closeMobileNav()">El socio</a>
+  <a href="/#contacto" class="mobile-cta" onclick="closeMobileNav()">Solicite un diagnóstico de 30 minutos →</a>
 </div>
 
-<nav id="mainNav">
-  <div class="nav-logo"><a href="/"><img src="/assets/logo-light.svg" width="861" height="138" alt="Ibarra Quezada Abogados" class="nav-logo-img"></a></div>
+<nav id="mainNav" class="on-negro" aria-label="Principal">
+  <a href="/" class="nav-logo" aria-label="Ibarra Quezada Abogados, inicio"><img class="logo-dark" src="/assets/logo-dark.svg" width="861" height="138" alt="Ibarra Quezada Abogados"><img class="logo-light" src="/assets/logo-light.svg" width="861" height="138" alt="" aria-hidden="true"></a>
   <ul class="nav-links">
-    <li><a href="/#servicios">Servicios</a></li>
-    <li><a href="/areas-de-practica/">Áreas</a></li>
     <li><a href="/#nosotros">Firma</a></li>
+    <li><a href="/areas-de-practica/">Áreas</a></li>
+    <li><a href="/#metodologia">Método</a></li>
     <li><a href="/#contacto" class="nav-cta">Contacto</a></li>
   </ul>
   <button class="hamburger" id="hamburger" onclick="openMobileNav()" aria-label="Abrir menú">
@@ -68,17 +69,15 @@
   </button>
 </nav>
 
-<div class="practica-breadcrumb"><a href="/">Inicio</a> / <a href="/areas-de-practica/">Áreas de práctica</a> / Gobierno corporativo y cumplimiento regulatorio</div>
-
-<section class="practica-hero">
-  <div class="practica-hero-num" aria-hidden="true">04</div>
-  <div class="practica-hero-inner fade-up">
+<section class="practica-hero hero-foto">
+  <div class="hero-foto-bg" aria-hidden="true"><img src="/assets/img/areas-panel-2.jpg" alt="" fetchpriority="high"></div>
+  <div class="practica-hero-inner">
+    <div class="practica-breadcrumb"><a href="/">Inicio</a> / <a href="/areas-de-practica/">Áreas de práctica</a> / Gobierno corporativo y cumplimiento regulatorio</div>
     <div class="hero-eyebrow"><span>Área de práctica</span></div>
     <h1>Gobierno corporativo y cumplimiento regulatorio</h1>
-    <div class="practica-hero-rule"></div>
     <p class="practica-hero-sub">Convertimos las obligaciones corporativas y regulatorias en estructuras de control que acompañan el crecimiento de la empresa.</p>
     <div class="hero-actions">
-      <a href="/#contacto" class="btn-primary"><span>Preparemos su siguiente decisión</span></a>
+      <a href="/#contacto" class="btn-gold">Solicite un diagnóstico de 30 minutos</a>
     </div>
   </div>
 </section>
@@ -91,7 +90,7 @@
   <div class="problema-grid">
     <div class="problema-intro fade-up">
       <p>A medida que una empresa crece, también crecen sus obligaciones legales y regulatorias, y el costo de no tenerlas resueltas. El gobierno corporativo que funcionaba con tres socios rara vez alcanza cuando hay inversionistas, comités o una operación más compleja.</p>
-      <p style="margin-top:20px"><a href="/#contacto" class="btn-secondary">Revisar mi situación →</a></p>
+      <p style="margin-top:20px"><a href="/#contacto" class="btn-secondary">Solicite un diagnóstico de 30 minutos →</a></p>
     </div>
     <ul class="trigger-list fade-up">
       <li>Va a recibir inversión y un inversionista pide gobierno corporativo formal.</li>
@@ -116,59 +115,6 @@
     <div class="servicio-practica-row fade-up"><div class="servicio-practica-num">04</div><div class="servicio-practica-text">Cumplimiento en contratación pública y con gobierno</div></div>
     <div class="servicio-practica-row fade-up"><div class="servicio-practica-num">05</div><div class="servicio-practica-text">Actas de asamblea y libros corporativos actualizados</div></div>
     <div class="servicio-practica-row fade-up"><div class="servicio-practica-num">06</div><div class="servicio-practica-text">Auditorías legales previas a inversión</div></div>
-  </div>
-</section>
-
-<section class="section-enfoque">
-  <div class="fade-up">
-    <div class="section-label">Cómo trabajamos</div>
-    <h2 class="section-title">El Método IQ aplicado<br>a <em>compliance</em></h2>
-  </div>
-  <div class="enfoque-steps">
-    <div class="enfoque-step fade-up">
-      <div class="enfoque-step-num">01</div>
-      <div class="enfoque-step-title">Entender</div>
-      <div class="enfoque-step-desc">Revisamos cómo se toman hoy las decisiones en su empresa: quién las toma, qué políticas existen y cuáles solo viven de manera informal.</div>
-    </div>
-    <div class="enfoque-step fade-up">
-      <div class="enfoque-step-num">02</div>
-      <div class="enfoque-step-title">Anticipar</div>
-      <div class="enfoque-step-desc">Identificamos el riesgo regulatorio y de gobierno corporativo concreto, antes de que se convierta en un obstáculo frente a un inversionista o regulador.</div>
-    </div>
-    <div class="enfoque-step fade-up">
-      <div class="enfoque-step-num">03</div>
-      <div class="enfoque-step-title">Estructurar</div>
-      <div class="enfoque-step-desc">Diseñamos los órganos de gobierno, políticas de compliance y estructuras de control que corresponden al tamaño y etapa de su empresa.</div>
-    </div>
-    <div class="enfoque-step fade-up">
-      <div class="enfoque-step-num">04</div>
-      <div class="enfoque-step-title">Acompañar</div>
-      <div class="enfoque-step-desc">Ajustamos la estructura a cada nueva etapa del negocio.</div>
-    </div>
-  </div>
-</section>
-
-<section class="section-cliente">
-  <div class="fade-up">
-    <div class="section-label">Para quién es</div>
-    <h2 class="section-title">Tipo de <em>empresa</em></h2>
-  </div>
-  <div class="cliente-grid">
-    <div class="cliente-item fade-up">
-      <div class="cliente-num">01</div>
-      <div class="cliente-name">Startups & Emprendedores</div>
-      <div class="cliente-desc">Necesitan gobierno corporativo formal como condición para cerrar una ronda con inversionistas institucionales.</div>
-    </div>
-    <div class="cliente-item fade-up">
-      <div class="cliente-num">02</div>
-      <div class="cliente-name">PyMEs & Empresas Familiares</div>
-      <div class="cliente-desc">Formalizan un gobierno corporativo que hoy depende de acuerdos informales entre socios.</div>
-    </div>
-    <div class="cliente-item fade-up">
-      <div class="cliente-num">03</div>
-      <div class="cliente-name">Corporativos & Grupos Empresariales</div>
-      <div class="cliente-desc">Diseñan consejos, comités y políticas internas que ya no pueden permitirse zonas grises.</div>
-    </div>
   </div>
 </section>
 
@@ -213,7 +159,7 @@
     <div class="section-label">Primer paso</div>
     <h2 class="section-title">Conversemos sobre<br>su próxima <em>decisión.</em></h2>
     <div class="cta-final-actions">
-      <a href="/#contacto" class="btn-gold">Consultar con un abogado</a>
+      <a href="/#contacto" class="btn-gold">Solicite un diagnóstico de 30 minutos</a>
       <a href="tel:+525561062382" class="btn-outline-light">55 6106 2382</a>
       <a href="https://wa.me/525561062382?text=Hola%2C%20me%20interesa%20agendar%20un%20diagn%C3%B3stico%20con%20Ibarra%20Quezada%20Abogados." class="btn-outline-light btn-wa" target="_blank" rel="noopener"><svg class="ic-wa" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 20l1.4-4.2A8 8 0 1 1 8.3 18.7L4 20z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="miter"/><path d="M9 9.5c0 2.6 2.4 5 5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>WhatsApp</a>
     </div>
@@ -260,7 +206,7 @@
     <ul class="footer-links">
       <li><a href="mailto:contacto@ibarraquezada.com">contacto@ibarraquezada.com</a></li>
       <li><a href="tel:+525561062382">55 6106 2382</a></li>
-      <li><a href="/#contacto">Contáctenos</a></li>
+      <li><a href="/#contacto">Contacto</a></li>
     </ul>
   </div>
 </footer>

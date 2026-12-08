@@ -3,7 +3,7 @@
    Tokens del sistema de marca (BROCHURE IQ):
    blanco #FFFFFF / negro #141414, acento terracota #C24A1A sobre claro y #D8551D sobre oscuro,
    esquinas cuadradas en todo. La página se lee como un instrumento
-   corporativo: hero, firma, cifras, áreas, método, sectores, socio, contacto.
+   corporativo: hero, firma, áreas, método, sectores, socio, contacto.
 ═══════════════════════════════════════════════════════════════ */
 
 :root {
@@ -246,14 +246,6 @@ section { position: relative; }
 .metodo .wrap { position: relative; }
 .metodo-head { max-width: 900px; margin-bottom: 56px; }
 .metodo-head .h-section { margin: 22px 0 28px; }
-/* ═══ EXPERIENCIA (cifras) ═════════════════════════════════ */
-.cifras { padding: clamp(56px, 5.5vw, 80px) 0; }
-.cifras-grid { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(28px, 4vw, 64px); }
-.cifras-grid li { border-top: 1px solid var(--ink); padding-top: 26px; }
-.cifra { display: block; font-family: var(--f-display); font-weight: 300; font-size: clamp(64px, 7.4vw, 112px); line-height: .9; letter-spacing: -0.03em; color: var(--ink); font-variant-numeric: lining-nums; }
-.cifra i { font-style: normal; color: var(--accent); margin-right: .04em; }
-.cifra-t { display: block; margin-top: 18px; font-size: 16px; line-height: 1.5; color: var(--ink-muted); max-width: 26ch; }
-
 /* ═══ ÁREAS (mosaico) ══════════════════════════════════════ */
 .areas-mosaico { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 40px; border-top: 1px solid var(--line-crema); border-left: 1px solid var(--line-crema); }
 .area-card {
@@ -263,6 +255,7 @@ section { position: relative; }
 }
 .area-card::before { content: ''; position: absolute; left: 0; top: -1px; width: 100%; height: 2px; background: var(--accent); transform: scaleX(0); transform-origin: left; transition: transform .6s var(--ease); }
 .area-card:hover { background: var(--card-crema); }
+.s-card .area-card:hover { background: #fff; }
 .area-card:hover::before, .area-card:focus-visible::before { transform: scaleX(1); }
 .area-n { font-size: 13px; font-weight: 600; letter-spacing: .1em; color: var(--accent); }
 .area-t { font-family: var(--f-display); font-size: clamp(23px, 2vw, 28px); line-height: 1.15; font-weight: 400; margin-top: 10px; }
@@ -498,8 +491,6 @@ footer.site-footer { padding: 72px 0 28px; border-top: 1px solid var(--line-negr
   .carousel-meta .bar i { position: absolute; left: 0; top: 0; height: 100%; width: 25%; background: var(--accent); transition: transform .3s var(--ease); }
 
   /* ─── Experiencia, áreas y método ─── */
-  .cifras-grid { grid-template-columns: 1fr; gap: 30px; }
-  .cifra-t { margin-top: 12px; }
   .areas-mosaico { grid-template-columns: 1fr; margin-top: 32px; }
   .area-card { padding: 24px 20px 26px; }
   .area-t { margin-top: 10px; font-size: 23px; }

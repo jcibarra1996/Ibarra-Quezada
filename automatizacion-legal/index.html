@@ -47,20 +47,21 @@
 <body>
 
 <div class="mobile-overlay" id="mobileOverlay" onclick="closeMobileNav()"></div>
-<div class="mobile-nav" id="mobileNav">
-  <button class="mobile-nav-close" onclick="closeMobileNav()">✕</button>
-  <a href="/#servicios" onclick="closeMobileNav()">Servicios</a>
-  <a href="/areas-de-practica/" onclick="closeMobileNav()">Áreas</a>
-  <a href="/#nosotros" onclick="closeMobileNav()">Firma</a>
-  <a href="/#contacto" onclick="closeMobileNav()" style="color:var(--dorado-palo);margin-top:20px">Contáctenos →</a>
+<div class="mobile-nav" id="mobileNav" aria-label="Menú">
+  <button class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Cerrar menú">✕</button>
+  <a href="/#nosotros" onclick="closeMobileNav()">La firma</a>
+  <a href="/areas-de-practica/" onclick="closeMobileNav()">Áreas de práctica</a>
+  <a href="/#metodologia" onclick="closeMobileNav()">Método IQ</a>
+  <a href="/#socio" onclick="closeMobileNav()">El socio</a>
+  <a href="/?area=automatizacion-legal#contacto" class="mobile-cta" onclick="closeMobileNav()">Solicite un diagnóstico de 30 minutos →</a>
 </div>
 
-<nav id="mainNav">
-  <div class="nav-logo"><a href="/"><img src="/assets/logo-light.svg" width="861" height="138" alt="Ibarra Quezada Abogados" class="nav-logo-img"></a></div>
+<nav id="mainNav" class="on-negro" aria-label="Principal">
+  <a href="/" class="nav-logo" aria-label="Ibarra Quezada Abogados, inicio"><img class="logo-dark" src="/assets/logo-dark.svg" width="861" height="138" alt="Ibarra Quezada Abogados"><img class="logo-light" src="/assets/logo-light.svg" width="861" height="138" alt="" aria-hidden="true"></a>
   <ul class="nav-links">
-    <li><a href="/#servicios">Servicios</a></li>
-    <li><a href="/areas-de-practica/">Áreas</a></li>
     <li><a href="/#nosotros">Firma</a></li>
+    <li><a href="/areas-de-practica/">Áreas</a></li>
+    <li><a href="/#metodologia">Método</a></li>
     <li><a href="/#contacto" class="nav-cta">Contacto</a></li>
   </ul>
   <button class="hamburger" id="hamburger" onclick="openMobileNav()" aria-label="Abrir menú">
@@ -68,18 +69,15 @@
   </button>
 </nav>
 
-<div class="practica-breadcrumb"><a href="/">Inicio</a> / <a href="/areas-de-practica/">Áreas de práctica</a> / Automatización legal</div>
-
-<section class="practica-hero">
-  <div class="practica-hero-num" aria-hidden="true">06</div>
-  <div class="practica-hero-inner fade-up">
+<section class="practica-hero hero-foto">
+  <div class="hero-foto-bg" aria-hidden="true"><img src="/assets/img/contacto-fondo.jpg" alt="" fetchpriority="high"></div>
+  <div class="practica-hero-inner">
+    <div class="practica-breadcrumb"><a href="/">Inicio</a> / <a href="/areas-de-practica/">Áreas de práctica</a> / Automatización legal</div>
     <div class="hero-eyebrow"><span>Automatización legal</span></div>
     <h1>Procesos legales que avanzan sin perder control.</h1>
-    <div class="practica-hero-rule"></div>
     <p class="practica-hero-sub">Diseñamos sistemas para que contratos, aprobaciones, documentos y obligaciones sigan un proceso definido: con información completa, responsables claros y visibilidad sobre cada pendiente.</p>
     <div class="hero-actions">
-      <a href="/?area=automatizacion-legal#contacto" class="btn-primary"><span>Quiero automatizar un proceso</span></a>
-      <a href="#soluciones" class="btn-secondary">Ver soluciones →</a>
+      <a href="/?area=automatizacion-legal#contacto" class="btn-gold">Solicite un diagnóstico de 30 minutos</a>
     </div>
   </div>
 </section>
@@ -223,7 +221,7 @@
     <h2 class="section-title">¿Hay un proceso legal que hoy depende<br>de correos, Excel o <em>seguimiento manual?</em></h2>
     <p class="confianza-text" style="max-width:640px;margin-left:auto;margin-right:auto;color:rgba(255,255,255,0.72)">Cuéntenos cómo trabaja hoy su equipo y revisemos qué parte del proceso conviene ordenar primero.</p>
     <div class="cta-final-actions" style="margin-top:44px">
-      <a href="/?area=automatizacion-legal#contacto" class="btn-gold">Automatice un proceso legal →</a>
+      <a href="/?area=automatizacion-legal#contacto" class="btn-gold">Solicite un diagnóstico de 30 minutos</a>
       <a href="tel:+525561062382" class="btn-outline-light">55 6106 2382</a>
       <a href="https://wa.me/525561062382?text=Hola%2C%20me%20interesa%20agendar%20un%20diagn%C3%B3stico%20con%20Ibarra%20Quezada%20Abogados." class="btn-outline-light btn-wa" target="_blank" rel="noopener"><svg class="ic-wa" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 20l1.4-4.2A8 8 0 1 1 8.3 18.7L4 20z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="miter"/><path d="M9 9.5c0 2.6 2.4 5 5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>WhatsApp</a>
     </div>
@@ -272,7 +270,7 @@
     <ul class="footer-links">
       <li><a href="mailto:contacto@ibarraquezada.com">contacto@ibarraquezada.com</a></li>
       <li><a href="tel:+525561062382">55 6106 2382</a></li>
-      <li><a href="/#contacto">Contáctenos</a></li>
+      <li><a href="/#contacto">Contacto</a></li>
     </ul>
   </div>
 </footer>

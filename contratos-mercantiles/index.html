@@ -48,20 +48,21 @@
 <body>
 
 <div class="mobile-overlay" id="mobileOverlay" onclick="closeMobileNav()"></div>
-<div class="mobile-nav" id="mobileNav">
-  <button class="mobile-nav-close" onclick="closeMobileNav()">✕</button>
-  <a href="/#servicios" onclick="closeMobileNav()">Servicios</a>
-  <a href="/areas-de-practica/" onclick="closeMobileNav()">Áreas</a>
-  <a href="/#nosotros" onclick="closeMobileNav()">Firma</a>
-  <a href="/#contacto" onclick="closeMobileNav()" style="color:var(--dorado-palo);margin-top:20px">Contáctenos →</a>
+<div class="mobile-nav" id="mobileNav" aria-label="Menú">
+  <button class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Cerrar menú">✕</button>
+  <a href="/#nosotros" onclick="closeMobileNav()">La firma</a>
+  <a href="/areas-de-practica/" onclick="closeMobileNav()">Áreas de práctica</a>
+  <a href="/#metodologia" onclick="closeMobileNav()">Método IQ</a>
+  <a href="/#socio" onclick="closeMobileNav()">El socio</a>
+  <a href="/#contacto" class="mobile-cta" onclick="closeMobileNav()">Solicite un diagnóstico de 30 minutos →</a>
 </div>
 
-<nav id="mainNav">
-  <div class="nav-logo"><a href="/"><img src="/assets/logo-light.svg" width="861" height="138" alt="Ibarra Quezada Abogados" class="nav-logo-img"></a></div>
+<nav id="mainNav" class="on-negro" aria-label="Principal">
+  <a href="/" class="nav-logo" aria-label="Ibarra Quezada Abogados, inicio"><img class="logo-dark" src="/assets/logo-dark.svg" width="861" height="138" alt="Ibarra Quezada Abogados"><img class="logo-light" src="/assets/logo-light.svg" width="861" height="138" alt="" aria-hidden="true"></a>
   <ul class="nav-links">
-    <li><a href="/#servicios">Servicios</a></li>
-    <li><a href="/areas-de-practica/">Áreas</a></li>
     <li><a href="/#nosotros">Firma</a></li>
+    <li><a href="/areas-de-practica/">Áreas</a></li>
+    <li><a href="/#metodologia">Método</a></li>
     <li><a href="/#contacto" class="nav-cta">Contacto</a></li>
   </ul>
   <button class="hamburger" id="hamburger" onclick="openMobileNav()" aria-label="Abrir menú">
@@ -69,18 +70,54 @@
   </button>
 </nav>
 
-<div class="practica-breadcrumb"><a href="/">Inicio</a> / <a href="/areas-de-practica/">Áreas de práctica</a> / Contratos mercantiles y civiles</div>
-
-<section class="practica-hero">
-  <div class="practica-hero-num" aria-hidden="true">02</div>
-  <div class="practica-hero-inner fade-up">
+<section class="practica-hero hero-foto">
+  <div class="hero-foto-bg" aria-hidden="true"><img src="/assets/img/areas-panel-1.jpg" alt="" fetchpriority="high"></div>
+  <div class="practica-hero-inner">
+    <div class="practica-breadcrumb"><a href="/">Inicio</a> / <a href="/areas-de-practica/">Áreas de práctica</a> / Contratos mercantiles y civiles</div>
     <div class="hero-eyebrow"><span>Área de práctica</span></div>
     <h1>Contratos mercantiles y civiles</h1>
-    <div class="practica-hero-rule"></div>
     <p class="practica-hero-sub">Diseñamos, revisamos y negociamos contratos para proteger las operaciones comerciales de su empresa antes de que una cláusula se convierta en un problema.</p>
     <div class="hero-actions">
-      <a href="/#contacto" class="btn-primary"><span>Preparemos su siguiente decisión</span></a>
+      <a href="/#contacto" class="btn-gold">Solicite un diagnóstico de 30 minutos</a>
     </div>
+  </div>
+</section>
+
+<section class="section-problema">
+  <div class="fade-up">
+    <div class="section-label">El problema</div>
+    <h2 class="section-title">¿Cuándo necesita<br>revisar el <em>contrato?</em></h2>
+  </div>
+  <div class="problema-grid">
+    <div class="problema-intro fade-up">
+      <p>La mayoría de los conflictos comerciales no nacen de la mala fe, sino de contratos ambiguos, incompletos o copiados de una plantilla genérica que nadie adaptó al negocio real.</p>
+      <p style="margin-top:20px"><a href="/#contacto" class="btn-secondary">Solicite un diagnóstico de 30 minutos →</a></p>
+    </div>
+    <ul class="trigger-list fade-up">
+      <li>Va a firmar un contrato con un proveedor, cliente o socio comercial importante.</li>
+      <li>Un tercero le presentó un contrato y no está seguro de qué está aceptando.</li>
+      <li>Necesita formalizar una relación comercial que hoy opera solo de palabra.</li>
+      <li>Va a lanzar una nueva línea de negocio y necesita contratos que la sostengan.</li>
+      <li>Tiene contratos vigentes que nunca fueron revisados por un abogado.</li>
+      <li>Un contrato ya generó una disputa o un incumplimiento.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section-servicios-practica">
+  <div class="fade-up">
+    <div class="section-label">Qué hacemos</div>
+    <h2 class="section-title">Servicios <em>incluidos</em></h2>
+  </div>
+  <div class="servicios-practica-list">
+    <div class="servicio-practica-row fade-up"><div class="servicio-practica-num">01</div><div class="servicio-practica-text">Contratos de prestación de servicios y de servicios u obras especializadas (art. 13 de la Ley Federal del Trabajo)</div></div>
+    <div class="servicio-practica-row fade-up"><div class="servicio-practica-num">02</div><div class="servicio-practica-text">Contratos de compraventa y suministro</div></div>
+    <div class="servicio-practica-row fade-up"><div class="servicio-practica-num">03</div><div class="servicio-practica-text">Acuerdos de distribución y representación comercial</div></div>
+    <div class="servicio-practica-row fade-up"><div class="servicio-practica-num">04</div><div class="servicio-practica-text">Contratos de arrendamiento comercial e industrial</div></div>
+    <div class="servicio-practica-row fade-up"><div class="servicio-practica-num">05</div><div class="servicio-practica-text">Licencias de uso de marca, tecnología y franquicias</div></div>
+    <div class="servicio-practica-row fade-up"><div class="servicio-practica-num">06</div><div class="servicio-practica-text">Convenios de confidencialidad (NDA) y no competencia</div></div>
+    <div class="servicio-practica-row fade-up"><div class="servicio-practica-num">07</div><div class="servicio-practica-text">Contratos de colaboración y joint venture</div></div>
+    <div class="servicio-practica-row fade-up"><div class="servicio-practica-num">08</div><div class="servicio-practica-text">Revisión y negociación de contratos que terceros le presenten</div></div>
   </div>
 </section>
 
@@ -117,97 +154,6 @@
         <span id="docHint">Pase el cursor para revisar</span>
         <span class="tally">Cláusulas señaladas <b id="tally">0</b> / 6</span>
       </div>
-    </div>
-  </div>
-</section>
-
-<section class="section-problema">
-  <div class="fade-up">
-    <div class="section-label">El problema</div>
-    <h2 class="section-title">¿Cuándo necesita<br>revisar el <em>contrato?</em></h2>
-  </div>
-  <div class="problema-grid">
-    <div class="problema-intro fade-up">
-      <p>La mayoría de los conflictos comerciales no nacen de la mala fe, sino de contratos ambiguos, incompletos o copiados de una plantilla genérica que nadie adaptó al negocio real.</p>
-      <p style="margin-top:20px"><a href="/#contacto" class="btn-secondary">Revisar mi contrato →</a></p>
-    </div>
-    <ul class="trigger-list fade-up">
-      <li>Va a firmar un contrato con un proveedor, cliente o socio comercial importante.</li>
-      <li>Un tercero le presentó un contrato y no está seguro de qué está aceptando.</li>
-      <li>Necesita formalizar una relación comercial que hoy opera solo de palabra.</li>
-      <li>Va a lanzar una nueva línea de negocio y necesita contratos que la sostengan.</li>
-      <li>Tiene contratos vigentes que nunca fueron revisados por un abogado.</li>
-      <li>Un contrato ya generó una disputa o un incumplimiento.</li>
-    </ul>
-  </div>
-</section>
-
-<section class="section-servicios-practica">
-  <div class="fade-up">
-    <div class="section-label">Qué hacemos</div>
-    <h2 class="section-title">Servicios <em>incluidos</em></h2>
-  </div>
-  <div class="servicios-practica-list">
-    <div class="servicio-practica-row fade-up"><div class="servicio-practica-num">01</div><div class="servicio-practica-text">Contratos de prestación de servicios y de servicios u obras especializadas (art. 13 de la Ley Federal del Trabajo)</div></div>
-    <div class="servicio-practica-row fade-up"><div class="servicio-practica-num">02</div><div class="servicio-practica-text">Contratos de compraventa y suministro</div></div>
-    <div class="servicio-practica-row fade-up"><div class="servicio-practica-num">03</div><div class="servicio-practica-text">Acuerdos de distribución y representación comercial</div></div>
-    <div class="servicio-practica-row fade-up"><div class="servicio-practica-num">04</div><div class="servicio-practica-text">Contratos de arrendamiento comercial e industrial</div></div>
-    <div class="servicio-practica-row fade-up"><div class="servicio-practica-num">05</div><div class="servicio-practica-text">Licencias de uso de marca, tecnología y franquicias</div></div>
-    <div class="servicio-practica-row fade-up"><div class="servicio-practica-num">06</div><div class="servicio-practica-text">Convenios de confidencialidad (NDA) y no competencia</div></div>
-    <div class="servicio-practica-row fade-up"><div class="servicio-practica-num">07</div><div class="servicio-practica-text">Contratos de colaboración y joint venture</div></div>
-    <div class="servicio-practica-row fade-up"><div class="servicio-practica-num">08</div><div class="servicio-practica-text">Revisión y negociación de contratos que terceros le presenten</div></div>
-  </div>
-</section>
-
-<section class="section-enfoque">
-  <div class="fade-up">
-    <div class="section-label">Cómo trabajamos</div>
-    <h2 class="section-title">El Método IQ aplicado<br>a <em>contratos</em></h2>
-  </div>
-  <div class="enfoque-steps">
-    <div class="enfoque-step fade-up">
-      <div class="enfoque-step-num">01</div>
-      <div class="enfoque-step-title">Entender</div>
-      <div class="enfoque-step-desc">Entendemos la operación comercial real detrás del contrato: quién asume qué riesgo y qué se espera de cada parte.</div>
-    </div>
-    <div class="enfoque-step fade-up">
-      <div class="enfoque-step-num">02</div>
-      <div class="enfoque-step-title">Anticipar</div>
-      <div class="enfoque-step-desc">Revisamos cláusula por cláusula: objeto, pagos, terminación, confidencialidad, resolución de controversias.</div>
-    </div>
-    <div class="enfoque-step fade-up">
-      <div class="enfoque-step-num">03</div>
-      <div class="enfoque-step-title">Estructurar</div>
-      <div class="enfoque-step-desc">Redactamos o corregimos el contrato para que refleje el acuerdo comercial real y proteja a su empresa si algo no sale como se esperaba.</div>
-    </div>
-    <div class="enfoque-step fade-up">
-      <div class="enfoque-step-num">04</div>
-      <div class="enfoque-step-title">Acompañar</div>
-      <div class="enfoque-step-desc">Ajustamos la estructura a cada nueva etapa del negocio.</div>
-    </div>
-  </div>
-</section>
-
-<section class="section-cliente">
-  <div class="fade-up">
-    <div class="section-label">Para quién es</div>
-    <h2 class="section-title">Tipo de <em>empresa</em></h2>
-  </div>
-  <div class="cliente-grid">
-    <div class="cliente-item fade-up">
-      <div class="cliente-num">01</div>
-      <div class="cliente-name">Startups & Emprendedores</div>
-      <div class="cliente-desc">Firman sus primeros contratos con proveedores y clientes y necesitan que sean claros desde el inicio.</div>
-    </div>
-    <div class="cliente-item fade-up">
-      <div class="cliente-num">02</div>
-      <div class="cliente-name">PyMEs & Empresas Familiares</div>
-      <div class="cliente-desc">Operan con contratos heredados o plantillas genéricas que nunca se adaptaron al negocio.</div>
-    </div>
-    <div class="cliente-item fade-up">
-      <div class="cliente-num">03</div>
-      <div class="cliente-name">Corporativos & Grupos Empresariales</div>
-      <div class="cliente-desc">Negocian contratos de alto valor donde cada cláusula tiene peso económico real.</div>
     </div>
   </div>
 </section>
@@ -253,7 +199,7 @@
     <div class="section-label">Primer paso</div>
     <h2 class="section-title">Conversemos sobre<br>su próxima <em>decisión.</em></h2>
     <div class="cta-final-actions">
-      <a href="/#contacto" class="btn-gold">Consultar con un abogado</a>
+      <a href="/#contacto" class="btn-gold">Solicite un diagnóstico de 30 minutos</a>
       <a href="tel:+525561062382" class="btn-outline-light">55 6106 2382</a>
       <a href="https://wa.me/525561062382?text=Hola%2C%20me%20interesa%20agendar%20un%20diagn%C3%B3stico%20con%20Ibarra%20Quezada%20Abogados." class="btn-outline-light btn-wa" target="_blank" rel="noopener"><svg class="ic-wa" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 20l1.4-4.2A8 8 0 1 1 8.3 18.7L4 20z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="miter"/><path d="M9 9.5c0 2.6 2.4 5 5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>WhatsApp</a>
     </div>
@@ -299,7 +245,7 @@
     <ul class="footer-links">
       <li><a href="mailto:contacto@ibarraquezada.com">contacto@ibarraquezada.com</a></li>
       <li><a href="tel:+525561062382">55 6106 2382</a></li>
-      <li><a href="/#contacto">Contáctenos</a></li>
+      <li><a href="/#contacto">Contacto</a></li>
     </ul>
   </div>
 </footer>
