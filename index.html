@@ -48,6 +48,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="image" href="assets/logo-dark.svg">
+<link rel="preload" as="image" href="assets/img/sectores-banda.jpg">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Instrument+Sans:wght@400..600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/home.css">
 <meta name="theme-color" content="#141414">
@@ -221,44 +222,14 @@
 
 <!-- ═══ PROEMIO ═══ -->
 <section class="hero s-negro" id="inicio" data-clause="Inicio">
-  <div class="wrap hero-grid">
+  <div class="hero-bg" aria-hidden="true"><img src="assets/img/sectores-banda.jpg" alt="" fetchpriority="high"></div>
+  <div class="wrap hero-inner">
     <div class="hero-copy">
-      <h1 class="h-display split">Protegemos las decisiones que cambian <em>el rumbo.</em></h1>
+      <h1 class="h-display split">Protegemos las decisiones que <em>cambian el rumbo.</em></h1>
+      <p class="hero-lead reveal" style="--d:.5s">Despacho mexicano de derecho corporativo. Acompañamos a dueños y directores en la estructura de su empresa, sus contratos y sus relaciones laborales, con el criterio de quien ha trabajado dentro de ellas.</p>
       <div class="hero-actions reveal" style="--d:.65s">
         <a href="#contacto" class="btn btn-accent" onclick="openContacto();return false;">Solicite un diagnóstico de 30 minutos <span class="arrow">→</span></a>
         <a href="#servicios" class="btn btn-line">Ver áreas de práctica</a>
-      </div>
-      <div class="hero-note reveal" style="--d:.8s">
-        <p>Leemos la letra chica antes de que usted la firme.</p>
-      </div>
-    </div>
-
-    <div class="doc-stage reveal" style="--d:.3s">
-      <p class="doc-m-claim" aria-hidden="true">Leemos la letra chica antes de que usted la firme.</p>
-      <div class="doc-window" id="docWindow">
-      <div class="doc" id="doc" aria-label="Contrato con cláusulas señaladas en revisión">
-        <div class="doc-layer base" id="docBase">
-          <div class="doc-head">Contrato de prestación de servicios</div>
-          <p>Que celebran, por una parte, <b>LA EMPRESA</b>, representada en este acto por su administrador único, y por la otra, <b>EL PROVEEDOR</b>, al tenor de las siguientes declaraciones y cláusulas.</p>
-          <div class="doc-sub">DECLARACIONES</div>
-          <p><b>I.</b> Declara LA EMPRESA que es una sociedad mercantil constituida conforme a las leyes mexicanas y que su representante cuenta con facultades suficientes para obligarla en los términos de este contrato.</p>
-          <p><b>II.</b> Declara EL PROVEEDOR que cuenta con los elementos propios y suficientes para cumplir con las obligaciones que asume.</p>
-          <div class="doc-sub">CLÁUSULAS</div>
-          <p><b>PRIMERA. Objeto.</b> EL PROVEEDOR se obliga a prestar a LA EMPRESA los servicios descritos en el Anexo A, <span class="flag" data-note="Niveles de servicio sin definir. El objeto queda abierto.">conforme a los niveles de servicio que las partes acuerden posteriormente</span>.</p>
-          <p><b>SEGUNDA. Contraprestación.</b> LA EMPRESA pagará la cantidad señalada en el Anexo B. <span class="flag" data-note="Cambio de precio unilateral. Negociar un mecanismo.">EL PROVEEDOR podrá actualizar sus tarifas en cualquier momento mediante simple aviso.</span></p>
-          <p><b>TERCERA. Vigencia.</b> El presente contrato tendrá una vigencia de doce meses y <span class="flag" data-note="Renovación automática. ¿Quién vigila el aviso de 90 días?">se renovará automáticamente por periodos iguales, salvo aviso por escrito con noventa días de anticipación</span>.</p>
-          <p><b>CUARTA. Confidencialidad.</b> <span class="flag" data-note="Obligación de una sola vía. Hacerla recíproca.">LA EMPRESA guardará estricta confidencialidad sobre la información que reciba de EL PROVEEDOR.</span></p>
-          <p><b>QUINTA. Cesión.</b> <span class="flag" data-note="Cesión libre. Pedir consentimiento previo y por escrito.">EL PROVEEDOR podrá ceder los derechos y obligaciones derivados de este contrato a cualquier tercero.</span></p>
-          <p><b>SEXTA. Terminación.</b> Cualquiera de las partes podrá dar por terminado el presente contrato en caso de incumplimiento de la otra, previa notificación por escrito.</p>
-          <p><b>SÉPTIMA. Jurisdicción.</b> Para la interpretación y cumplimiento de este contrato, <span class="flag" data-note="Foro a elección de una parte. Fijar uno desde hoy.">las partes se someten a los tribunales que EL PROVEEDOR designe</span>, renunciando a cualquier otro fuero que pudiera corresponderles.</p>
-          <div class="doc-sign"><div><span>LA EMPRESA</span></div><div><span>EL PROVEEDOR</span></div></div>
-        </div>
-        <div class="lens" id="lens" aria-hidden="true"><i></i><i></i><i></i><i></i><div class="lens-label" id="lensLabel"></div></div>
-      </div>
-      </div>
-      <div class="doc-caption">
-        <span id="docHint">Pase el cursor para revisar</span>
-        <span class="tally">Cláusulas señaladas <b id="tally">0</b> / 6</span>
       </div>
     </div>
   </div>
@@ -266,11 +237,6 @@
 </section>
 
 <!-- ═══ ÍNDICE ═══ -->
-<!-- Banda: Ciudad de México -->
-<section class="banda-foto s-negro" data-clause="Inicio" aria-hidden="true">
-  <img src="assets/img/sectores-banda.jpg" alt="" loading="lazy" data-parallax="0.12">
-</section>
-
 <section class="indice s-crema" aria-label="Índice" data-clause="Índice">
   <div class="wrap indice-grid">
     <div class="reveal">

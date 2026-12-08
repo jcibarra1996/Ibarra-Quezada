@@ -40,6 +40,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Instrument+Sans:wght@400..600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Instrument+Sans:wght@400..600&display=swap" rel="stylesheet"></noscript>
 <link rel="stylesheet" href="/assets/css/practica.css">
+<link rel="stylesheet" href="/assets/css/contrato-demo.css">
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>
 <script defer src="/assets/js/medicion.js"></script>
@@ -79,6 +80,43 @@
     <p class="practica-hero-sub">Diseñamos, revisamos y negociamos contratos para proteger las operaciones comerciales de su empresa antes de que una cláusula se convierta en un problema.</p>
     <div class="hero-actions">
       <a href="/#contacto" class="btn-primary"><span>Preparemos su siguiente decisión</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section-demo" id="como-revisamos" aria-labelledby="demoTitulo">
+  <div class="demo-grid">
+    <div class="demo-copy fade-up">
+      <div class="section-label">Cómo revisamos</div>
+      <h2 class="section-title" id="demoTitulo">Leemos la letra chica antes de que usted <em>la firme.</em></h2>
+      <p>Así se ve una revisión: cada cláusula con riesgo se señala y se explica en lenguaje de negocio.</p>
+    </div>
+    <div class="doc-stage">
+      <div class="doc-window" id="docWindow">
+      <div class="doc" id="doc" aria-label="Contrato con cláusulas señaladas en revisión">
+        <div class="doc-layer base" id="docBase">
+          <div class="doc-head">Contrato de prestación de servicios</div>
+          <p>Que celebran, por una parte, <b>LA EMPRESA</b>, representada en este acto por su administrador único, y por la otra, <b>EL PROVEEDOR</b>, al tenor de las siguientes declaraciones y cláusulas.</p>
+          <div class="doc-sub">DECLARACIONES</div>
+          <p><b>I.</b> Declara LA EMPRESA que es una sociedad mercantil constituida conforme a las leyes mexicanas y que su representante cuenta con facultades suficientes para obligarla en los términos de este contrato.</p>
+          <p><b>II.</b> Declara EL PROVEEDOR que cuenta con los elementos propios y suficientes para cumplir con las obligaciones que asume.</p>
+          <div class="doc-sub">CLÁUSULAS</div>
+          <p><b>PRIMERA. Objeto.</b> EL PROVEEDOR se obliga a prestar a LA EMPRESA los servicios descritos en el Anexo A, <span class="flag" data-note="Niveles de servicio sin definir. El objeto queda abierto.">conforme a los niveles de servicio que las partes acuerden posteriormente</span>.</p>
+          <p><b>SEGUNDA. Contraprestación.</b> LA EMPRESA pagará la cantidad señalada en el Anexo B. <span class="flag" data-note="Cambio de precio unilateral. Negociar un mecanismo.">EL PROVEEDOR podrá actualizar sus tarifas en cualquier momento mediante simple aviso.</span></p>
+          <p><b>TERCERA. Vigencia.</b> El presente contrato tendrá una vigencia de doce meses y <span class="flag" data-note="Renovación automática. ¿Quién vigila el aviso de 90 días?">se renovará automáticamente por periodos iguales, salvo aviso por escrito con noventa días de anticipación</span>.</p>
+          <p><b>CUARTA. Confidencialidad.</b> <span class="flag" data-note="Obligación de una sola vía. Hacerla recíproca.">LA EMPRESA guardará estricta confidencialidad sobre la información que reciba de EL PROVEEDOR.</span></p>
+          <p><b>QUINTA. Cesión.</b> <span class="flag" data-note="Cesión libre. Pedir consentimiento previo y por escrito.">EL PROVEEDOR podrá ceder los derechos y obligaciones derivados de este contrato a cualquier tercero.</span></p>
+          <p><b>SEXTA. Terminación.</b> Cualquiera de las partes podrá dar por terminado el presente contrato en caso de incumplimiento de la otra, previa notificación por escrito.</p>
+          <p><b>SÉPTIMA. Jurisdicción.</b> Para la interpretación y cumplimiento de este contrato, <span class="flag" data-note="Foro a elección de una parte. Fijar uno desde hoy.">las partes se someten a los tribunales que EL PROVEEDOR designe</span>, renunciando a cualquier otro fuero que pudiera corresponderles.</p>
+          <div class="doc-sign"><div><span>LA EMPRESA</span></div><div><span>EL PROVEEDOR</span></div></div>
+        </div>
+        <div class="lens" id="lens" aria-hidden="true"><i></i><i></i><i></i><i></i><div class="lens-label" id="lensLabel"></div></div>
+      </div>
+      </div>
+      <div class="doc-caption">
+        <span id="docHint">Pase el cursor para revisar</span>
+        <span class="tally">Cláusulas señaladas <b id="tally">0</b> / 6</span>
+      </div>
     </div>
   </div>
 </section>
@@ -270,5 +308,6 @@
 </div>
 
 <script src="/assets/js/practica.js"></script>
+<script src="/assets/js/contrato-demo.js" defer></script>
 </body>
 </html>
