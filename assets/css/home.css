@@ -561,6 +561,22 @@ section { position: relative; }
 .info-val a { text-decoration: none; font-size: 15px; word-break: break-word; }
 .info-val a:hover { color: var(--accent); }
 
+/* Cómo trabajamos un asunto */
+.asunto { margin-top: 64px; padding-top: 28px; border-top: 1px solid var(--line-negro); max-width: 1040px; }
+.asunto-pasos { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+.asunto-pasos li { display: flex; gap: 16px; align-items: baseline; }
+.asunto-n { font-family: var(--f-display); font-size: 34px; line-height: 1; color: var(--accent); font-weight: 300; flex-shrink: 0; }
+.asunto-pasos p { color: var(--ink-negro); font-size: 15.5px; line-height: 1.5; }
+.asunto-nota { margin-top: 26px; font-size: 14px; color: var(--ink-muted-negro); max-width: 72ch; }
+.contacto-info { margin-top: 56px; }
+
+/* WhatsApp: ícono de trazo, sin el verde de la marca */
+.btn-wa { gap: 10px; }
+.btn-wa .ic-wa { flex-shrink: 0; }
+
+/* La firma: un socio, con franqueza */
+.decl-socio { margin-top: 22px; padding-left: 18px; border-left: 2px solid var(--accent); font-size: 17px; line-height: 1.55; color: var(--ink); max-width: 52ch; }
+
 /* ═══ FOOTER ═══════════════════════════════════════════════ */
 footer.site-footer { padding: 88px 0 28px; border-top: 1px solid var(--line-negro); }
 .footer-grid { display: grid; grid-template-columns: minmax(0, 4fr) repeat(3, minmax(0, 2fr)); gap: 40px; }
@@ -682,6 +698,8 @@ footer.site-footer { padding: 88px 0 28px; border-top: 1px solid var(--line-negr
   .m-dock.show { transform: none; }
   .m-dock-cta { flex: 1; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px 18px; background: #fff; color: var(--ink); text-decoration: none; font-weight: 600; font-size: 14px; }
   .m-dock-tel { width: 56px; display: grid; place-items: center; color: var(--ink-negro); }
+  .m-dock-wa { border-right: 1px solid var(--line-negro); }
+  .m-dock-cta { font-size: 13.5px; padding: 16px 14px; }
   .m-dock-cta:active { background: var(--accent); color: #fff; }
 
   /* ─── Proemio ─── */
@@ -827,6 +845,10 @@ footer.site-footer { padding: 88px 0 28px; border-top: 1px solid var(--line-negr
   .contacto .h-display { font-size: clamp(42px, 12vw, 64px); margin: 20px 0 22px; }
   .contacto-actions .btn { width: 100%; justify-content: space-between; }
   .contacto-info { grid-template-columns: 1fr; margin-top: 48px; }
+  .asunto { margin-top: 44px; }
+  .contacto-actions .btn-wa { justify-content: flex-start; }
+  .asunto-pasos { grid-template-columns: 1fr; gap: 18px; }
+  .asunto-n { font-size: 28px; width: 22px; }
   .contacto-info > div { padding: 16px 0; border-bottom: 1px solid var(--line-negro); display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
   .info-label { margin: 0; }
   .info-val a { font-size: 14px; text-align: right; }

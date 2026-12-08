@@ -5,3 +5,10 @@ README.md
 .env.example
 despacho-web
 
+
+# Páginas retiradas del sitio publicado (se conservan en el repo)
+IQLAW
+startup-audit
+iq-contratos
+# Solo sirve a la consola local del despacho; api/contact.js no tiene dependencias
+package.json

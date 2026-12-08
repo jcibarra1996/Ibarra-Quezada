@@ -591,3 +591,20 @@ footer {
   .practica-hero.con-foto { grid-template-columns: 1fr; }
   .practica-hero-foto { aspect-ratio: 16 / 9; order: -1; }
 }
+
+/* Línea discreta hacia páginas de campaña */
+.practica-nota { margin-top: 28px; font-size: 15px; color: var(--gris); }
+.practica-nota a { color: var(--verde-oscuro); font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--crema-oscura); padding-bottom: 3px; transition: color .3s, border-color .3s; }
+.practica-nota a:hover { color: var(--dorado); border-color: var(--dorado); }
+
+/* WhatsApp: ícono de trazo dentro del botón */
+.btn-wa { display: inline-flex; align-items: center; gap: 10px; }
+.btn-wa .ic-wa { flex-shrink: 0; }
+
+/* Asamblea: qué incluye y qué necesitamos */
+.section-asamblea { padding: 100px 60px; background: var(--crema); }
+.asamblea-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(40px, 6vw, 96px); margin-top: 48px; align-items: start; }
+.asamblea-necesitamos h3 { font-family: var(--f-display); font-weight: 400; font-size: clamp(22px, 2vw, 28px); line-height: 1.2; margin-bottom: 8px; }
+.asamblea-necesitamos { background: var(--blanco); padding: 36px 32px; border: 1px solid var(--crema-oscura); }
+@media (max-width: 900px) { .asamblea-grid { grid-template-columns: 1fr; } }
+@media (max-width: 640px) { .section-asamblea { padding: 64px 20px; } .asamblea-necesitamos { padding: 26px 22px; } }

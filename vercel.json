@@ -2,7 +2,12 @@
   "headers": [
     {
       "source": "/IQLAW/(.*)",
-      "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
     }
   ],
   "redirects": [
@@ -13,6 +18,26 @@
     },
     {
       "source": "/iq-contratos",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/IQLAW",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/IQLAW/(.*)",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/startup-audit",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/startup-audit/(.*)",
       "destination": "/",
       "permanent": false
     }
