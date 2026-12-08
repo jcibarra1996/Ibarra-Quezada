@@ -64,10 +64,10 @@
 <div class="mobile-overlay" id="mobileOverlay" onclick="closeMobileNav()"></div>
 <div class="mobile-nav" id="mobileNav" aria-label="Menú">
   <button class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Cerrar menú">✕</button>
-  <a href="#nosotros" onclick="closeMobileNav()"><small>I</small>La firma</a>
-  <a href="#servicios" onclick="closeMobileNav()"><small>II</small>Áreas de práctica</a>
-  <a href="#metodologia" onclick="closeMobileNav()"><small>III</small>Método IQ</a>
-  <a href="#socio" onclick="closeMobileNav()"><small>VI</small>El socio</a>
+  <a href="#nosotros" onclick="closeMobileNav()">La firma</a>
+  <a href="/areas-de-practica/" onclick="closeMobileNav()">Áreas de práctica</a>
+  <a href="#metodologia" onclick="closeMobileNav()">Método IQ</a>
+  <a href="#socio" onclick="closeMobileNav()">El socio</a>
   <a href="#contacto" class="mobile-cta" onclick="closeMobileNav();openContacto();return false;">Preparemos su siguiente decisión →</a>
   <div class="mobile-nav-foot">
     <a href="mailto:contacto@ibarraquezada.com">contacto@ibarraquezada.com</a>
@@ -79,15 +79,6 @@
 <div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
 
   <!-- Modal: Servicio Detalle -->
-  <div class="modal" id="modalServicio" style="display:none">
-    <div class="modal-header">
-      <div class="modal-eyebrow" id="modalEyebrow">Servicio</div>
-      <div class="modal-title" id="modalTitle">Título</div>
-      <button class="modal-close" onclick="closeAllModals()">✕</button>
-    </div>
-    <div class="modal-body" id="modalBody"></div>
-  </div>
-
   <!-- Modal: Aviso de Privacidad -->
   <div class="modal" id="modalPrivacidad" style="display:none" role="dialog" aria-labelledby="avisoTitulo">
     <div class="modal-header">
@@ -202,9 +193,9 @@
     <img src="assets/logo-light.svg" width="861" height="138" alt="" aria-hidden="true" class="logo-light">
   </a>
   <ul class="nav-links">
-    <li><a href="#nosotros"><span class="nav-num">I</span>Firma</a></li>
-    <li><a href="#servicios"><span class="nav-num">II</span>Áreas</a></li>
-    <li><a href="#metodologia"><span class="nav-num">III</span>Método</a></li>
+    <li><a href="#nosotros">Firma</a></li>
+    <li><a href="/areas-de-practica/">Áreas</a></li>
+    <li><a href="#metodologia">Método</a></li>
     <li><a href="#contacto" onclick="openContacto();return false;" class="nav-cta">Contacto</a></li>
   </ul>
   <button class="hamburger" id="hamburger" onclick="openMobileNav()" aria-label="Abrir menú"><span></span><span></span></button>
@@ -216,7 +207,6 @@
   <a href="tel:+525561062382" class="m-dock-tel" aria-label="Llamar al 55 6106 2382"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="miter"/></svg></a>
 </div>
 
-<div class="clause-indicator" id="clauseIndicator" aria-hidden="true"><span class="ci-bar"></span><span class="ci-text" id="ciText">Inicio</span></div>
 
 <main id="contenido">
 
@@ -236,272 +226,82 @@
   <div class="scroll-cue" aria-hidden="true"></div>
 </section>
 
-<!-- ═══ ÍNDICE ═══ -->
-<section class="indice s-crema" aria-label="Índice" data-clause="Índice">
-  <div class="wrap indice-grid">
-    <div class="reveal">
-      <div class="eyebrow">Índice</div>
-    </div>
-    <ol class="toc">
-      <li class="reveal" style="--d:.05s"><a href="#nosotros"><span class="toc-n">I</span><span class="toc-t">Declaraciones. La firma</span><span class="toc-p">↘</span></a></li>
-      <li class="reveal" style="--d:.1s"><a href="#servicios"><span class="toc-n">II</span><span class="toc-t">Objeto. Áreas de práctica</span><span class="toc-p">↘</span></a></li>
-      <li class="reveal" style="--d:.15s"><a href="#metodologia"><span class="toc-n">III</span><span class="toc-t">Método IQ</span><span class="toc-p">↘</span></a></li>
-      <li class="reveal" style="--d:.2s"><a href="#areas"><span class="toc-n">IV</span><span class="toc-t">Etapas de una empresa</span><span class="toc-p">↘</span></a></li>
-      <li class="reveal" style="--d:.25s"><a href="#sectores"><span class="toc-n">V</span><span class="toc-t">Sectores</span><span class="toc-p">↘</span></a></li>
-      <li class="reveal" style="--d:.3s"><a href="#socio"><span class="toc-n">VI</span><span class="toc-t">El socio</span><span class="toc-p">↘</span></a></li>
-      <li class="reveal" style="--d:.4s"><a href="#contacto" onclick="openContacto();return false;"><span class="toc-n">VII</span><span class="toc-t">Primer paso</span><span class="toc-p">↘</span></a></li>
-    </ol>
-  </div>
-</section>
-
-<!-- ═══ I. DECLARACIONES / LA FIRMA ═══ -->
-<section id="nosotros" class="s-crema pad" data-clause="I · Declaraciones">
+<!-- ═══ LA FIRMA ═══ -->
+<section id="nosotros" class="s-crema pad" data-clause="La firma">
   <div class="wrap">
     <div class="decl-head con-foto">
       <figure class="foto-bn decl-foto reveal" aria-hidden="true">
         <img src="assets/img/hero-panel.jpg" width="941" height="1672" alt="" loading="lazy">
       </figure>
       <div class="decl-intro">
-        <div class="eyebrow reveal">I · La firma</div>
+        <div class="eyebrow reveal">La firma</div>
         <h2 class="h-section split">El derecho, pensado como <em>infraestructura de negocio.</em></h2>
-        <p class="lead reveal">Las empresas no pueden detener una operación mientras la información se dispersa, las versiones se multiplican o las decisiones esperan una revisión tardía.</p>
-        <p class="lead reveal" style="--d:.1s">En Ibarra Quezada el derecho funciona como la estructura que sostiene esa operación: el sistema que permite construir, moverse y decidir. El derecho se mueve al mismo ritmo que el negocio: cuando constituye, contrata, invierte, crece o se transforma.</p>
-        <p class="decl-socio reveal" style="--d:.15s">Un socio que atiende personalmente cada asunto, con una red de corresponsales cuando el asunto lo exige.</p>
+        <p class="lead reveal">En Ibarra Quezada el derecho es la estructura que sostiene la operación de su empresa y se mueve a su ritmo: cuando constituye, contrata, invierte, crece o se transforma, sin que las decisiones esperen una revisión tardía.</p>
+        <p class="decl-socio reveal" style="--d:.1s">Un socio que atiende personalmente cada asunto, con una red de corresponsales cuando el asunto lo exige.</p>
+        <a href="assets/Ibarra-Quezada-Brochure.pdf" class="btn btn-line reveal firma-brochure" style="--d:.15s" download="Ibarra-Quezada-Brochure.pdf">Descargar brochure de la firma <span class="arrow">↓</span></a>
       </div>
-    </div>
-
-    <div class="clause-tag reveal" style="margin-bottom:22px">Declara Ibarra Quezada Abogados:</div>
-    <ol class="decl-list">
-      <li class="decl-item reveal">
-        <div class="decl-num">I.</div>
-        <div class="decl-title"><small>Que pone</small>El negocio antes que el papel</div>
-        <p class="decl-desc">Primero entendemos cómo funciona la empresa. Después determinamos qué estructura necesita.</p>
-      </li>
-      <li class="decl-item reveal">
-        <div class="decl-num">II.</div>
-        <div class="decl-title"><small>Que pone</small>La estructura antes que el documento</div>
-        <p class="decl-desc">El contrato, el acta o la política son la forma que toma una estructura ya pensada, no el punto de partida.</p>
-      </li>
-      <li class="decl-item reveal">
-        <div class="decl-num">III.</div>
-        <div class="decl-title"><small>Que pone</small>La operación antes que el modelo</div>
-        <p class="decl-desc">Cada estructura se diseña a partir de cómo funciona esa empresa en particular.</p>
-      </li>
-      <li class="decl-item reveal">
-        <div class="decl-num">IV.</div>
-        <div class="decl-title"><small>Que pone</small>Lo que sigue, antes que el cierre</div>
-        <p class="decl-desc">Una empresa sigue moviéndose después de cada decisión. La estructura tiene que poder moverse con ella.</p>
-      </li>
-    </ol>
-
-    <div class="decl-foot">
-      <p class="manifiesto reveal">Las decisiones complejas requieren estructura.</p>
-      <a href="assets/Ibarra-Quezada-Brochure.pdf" class="btn btn-line reveal" download="Ibarra-Quezada-Brochure.pdf">Descargar brochure de la firma <span class="arrow">↓</span></a>
     </div>
   </div>
 </section>
 
-<!-- ═══ II. OBJETO / ÁREAS DE PRÁCTICA ═══ -->
-<section id="servicios" class="s-card pad" data-clause="II · Objeto">
+<!-- ═══ EXPERIENCIA ═══ -->
+<section class="cifras s-card" data-clause="Experiencia" aria-label="Experiencia">
   <div class="wrap">
-    <div class="serv-head con-foto">
-      <div>
-        <div class="eyebrow reveal">II · Áreas de práctica</div>
-        <h2 class="h-section split">De la decisión a la <em>estructura.</em></h2>
-        <p class="lead reveal">Constituir una empresa, firmar un contrato, entrar a un nuevo mercado o vender el negocio son, antes que nada, decisiones de negocio. Nuestro trabajo es darles la estructura jurídica que permite ejecutarlas.</p>
-      </div>
-      <figure class="foto-bn serv-foto reveal" aria-hidden="true">
-        <img src="assets/img/servicios-header.jpg" width="1122" height="1402" alt="" loading="lazy">
-      </figure>
-    </div>
-
-    <div class="serv-group">
-      <div class="serv-group-label reveal"><b>Donde empieza el trabajo</b><span>Seis áreas, una sola estrategia</span></div>
-
-      <a class="serv-row reveal" href="/derecho-corporativo/" onclick="openServicio('corporativo');return false;">
-        <div class="serv-num">01</div>
-        <div><div class="serv-title">Constitución y estructuración corporativa</div><p class="serv-q">¿Quién decide el día que los socios no estén de acuerdo?</p></div>
-        <div class="serv-desc-col"><p class="serv-desc">La forma en que se constituye una empresa determina cómo crece, cómo se financia y quién decide qué el día que las cosas se complican. Diseñamos esa arquitectura societaria (S.A. de C.V., S. de R.L., SAPI) y los convenios entre socios a partir de cómo va a operar el negocio.</p><span class="serv-more link-arrow">Conocer más →</span></div>
-        <div class="serv-go" aria-hidden="true">↗</div>
-      </a>
-
-      <a class="serv-row reveal" href="/contratos-mercantiles/" onclick="openServicio('contratos');return false;">
-        <div class="serv-num">02</div>
-        <div><div class="serv-title">Contratos mercantiles y civiles</div><p class="serv-q">¿Qué pasa el día que la otra parte deja de cumplir?</p></div>
-        <div class="serv-desc-col"><p class="serv-desc">Cada relación comercial, con un proveedor, un distribuidor, un cliente clave, funciona de cierta manera en la práctica. Convertimos esa forma de operar en acuerdos que se pueden hacer cumplir: servicios, distribución, arrendamiento, licencias, confidencialidad.</p><span class="serv-more link-arrow">Conocer más →</span></div>
-        <div class="serv-go" aria-hidden="true">↗</div>
-      </a>
-
-      <a class="serv-row reveal" href="/consultoria-laboral/" onclick="openServicio('laboral');return false;">
-        <div class="serv-num">03</div>
-        <div><div class="serv-title">Consultoría y cumplimiento laboral</div><p class="serv-q">¿Cómo se ordena un equipo mientras crece?</p></div>
-        <div class="serv-desc-col"><p class="serv-desc">Contratar, organizar y hacer crecer un equipo tiene reglas específicas en México: contratos de trabajo, reglamentos internos, NOM-035, REPSE. Construimos esa estructura laboral al mismo tiempo que la empresa construye su equipo.</p><span class="serv-more link-arrow">Conocer más →</span></div>
-        <div class="serv-go" aria-hidden="true">↗</div>
-      </a>
-    </div>
-
-    <div class="serv-group">
-      <div class="serv-group-label reveal"><b>Cuando la empresa crece</b><span>Siguiente etapa</span></div>
-      <div class="serv-track" data-carousel>
-
-      <a class="serv-row compact reveal" href="/gobierno-corporativo-cumplimiento/" onclick="openServicio('gobierno');return false;">
-        <div class="serv-num">04</div>
-        <div><div class="serv-title">Gobierno corporativo y cumplimiento regulatorio</div><p class="serv-q">¿Quién aprueba qué, y dónde consta?</p></div>
-        <div class="serv-desc-col"><p class="serv-desc">Un consejo, un comité, una política de datos: la forma en que una empresa se gobierna es, en sí misma, parte de su arquitectura. La diseñamos para que resista la pregunta de un inversionista o un regulador.</p></div>
-        <div class="serv-go" aria-hidden="true">↗</div>
-      </a>
-
-      <a class="serv-row compact reveal" href="/fusiones-adquisiciones/" onclick="openServicio('ma');return false;">
-        <div class="serv-num">05</div>
-        <div><div class="serv-title">Fusiones, adquisiciones y due diligence</div><p class="serv-q">¿Qué dicen los contratos que no dice el pitch deck?</p></div>
-        <div class="serv-desc-col"><p class="serv-desc">Comprar, vender o fusionar una empresa es una de las decisiones que más cambia su trayectoria. Estructuramos la operación (due diligence, pactos de accionistas, términos de cierre) para que sostenga lo que el negocio va a ser después.</p></div>
-        <div class="serv-go" aria-hidden="true">↗</div>
-      </a>
-
-      <a class="serv-row compact reveal" href="/automatizacion-legal/">
-        <div class="serv-num">06</div>
-        <div><div class="serv-title">Automatización legal</div><p class="serv-q">¿Dónde vive hoy la última versión de cada contrato?</p></div>
-        <div class="serv-desc-col"><p class="serv-desc">Las empresas que crecen dejan de poder operar por correo y carpetas compartidas. Diseñamos cómo se generan, aprueban y dan seguimiento sus contratos y documentos para que lo legal avance al ritmo del negocio.</p></div>
-        <div class="serv-go" aria-hidden="true">↗</div>
-      </a>
-      </div>
-    </div>
+    <ul class="cifras-grid">
+      <li class="reveal"><span class="cifra"><i>+</i>7</span><span class="cifra-t">años de práctica en derecho corporativo</span></li>
+      <li class="reveal" style="--d:.08s"><span class="cifra">5</span><span class="cifra-t">países de Latinoamérica con un equipo legal a cargo</span></li>
+      <li class="reveal" style="--d:.16s"><span class="cifra"><i>+</i>200</span><span class="cifra-t">contratos al año gestionados desde dentro de la empresa</span></li>
+    </ul>
   </div>
-
 </section>
 
-<!-- ═══ III. MÉTODO IQ ═══ -->
-<section id="metodologia" class="metodo s-negro pad" data-clause="III · Método IQ">
+<!-- ═══ ÁREAS DE PRÁCTICA ═══ -->
+<section id="servicios" class="s-crema pad" data-clause="Áreas de práctica">
+  <div class="wrap">
+    <div class="eyebrow reveal">Qué hacemos</div>
+    <h2 class="h-section split" style="margin-top:22px">Áreas de <em>práctica.</em></h2>
+    <div class="areas-mosaico">
+      <a class="area-card reveal" style="--d:0.00s" href="/derecho-corporativo/"><span class="area-n">01</span><span class="area-t">Constitución y estructuración corporativa</span><span class="area-l">Sociedades, estatutos y convenios entre socios desde el inicio.</span><span class="area-go" aria-hidden="true">→</span></a>
+      <a class="area-card reveal" style="--d:0.05s" href="/contratos-mercantiles/"><span class="area-n">02</span><span class="area-t">Contratos mercantiles y civiles</span><span class="area-l">Acuerdos con proveedores, clientes y distribuidores que se pueden hacer cumplir.</span><span class="area-go" aria-hidden="true">→</span></a>
+      <a class="area-card reveal" style="--d:0.10s" href="/consultoria-laboral/"><span class="area-n">03</span><span class="area-t">Consultoría y cumplimiento laboral</span><span class="area-l">Contratos de trabajo, reglamentos internos, NOM-035 y REPSE.</span><span class="area-go" aria-hidden="true">→</span></a>
+      <a class="area-card reveal" style="--d:0.15s" href="/gobierno-corporativo-cumplimiento/"><span class="area-n">04</span><span class="area-t">Gobierno corporativo y cumplimiento</span><span class="area-l">Órganos de gobierno, políticas y libros corporativos en orden.</span><span class="area-go" aria-hidden="true">→</span></a>
+      <a class="area-card reveal" style="--d:0.20s" href="/fusiones-adquisiciones/"><span class="area-n">05</span><span class="area-t">Fusiones, adquisiciones y due diligence</span><span class="area-l">Revisión legal y estructura de la operación de compra o venta.</span><span class="area-go" aria-hidden="true">→</span></a>
+      <a class="area-card reveal" style="--d:0.25s" href="/automatizacion-legal/"><span class="area-n">06</span><span class="area-t">Automatización legal</span><span class="area-l">Cómo se generan, aprueban y controlan sus contratos y documentos.</span><span class="area-go" aria-hidden="true">→</span></a>
+    </div>
+    <a href="/areas-de-practica/" class="link-arrow reveal areas-todas">Ver todas las áreas de práctica →</a>
+  </div>
+</section>
+
+<!-- ═══ MÉTODO IQ ═══ -->
+<section id="metodologia" class="metodo s-negro pad" data-clause="Método IQ">
   <div class="metodo-bg" aria-hidden="true"></div>
   <div class="wrap">
     <div class="metodo-head">
-      <div class="eyebrow reveal">III · Cómo trabajamos</div>
+      <div class="eyebrow reveal">Cómo trabajamos</div>
       <h2 class="h-section split">Método <em>IQ.</em></h2>
-      <p class="lead reveal">Cada asunto empieza por entender la decisión, la operación y el nivel de riesgo de su empresa. Combinamos análisis jurídico y técnico para revisar información y contrastar versiones. El criterio final es siempre de un abogado que entiende la operación completa detrás del documento.</p>
+      <p class="lead reveal">Cada asunto empieza por entender la decisión, la operación y el nivel de riesgo de su empresa.</p>
     </div>
-
-    <div class="m-steps" id="mSteps" aria-hidden="true">
-      <span data-m="0"><b>01</b>Entender</span><span data-m="1"><b>02</b>Anticipar</span><span data-m="2"><b>03</b>Estructurar</span><span data-m="3"><b>04</b>Acompañar</span>
-    </div>
-    <div class="metodo-grid">
-      <div class="metodo-sticky" aria-hidden="true">
-        <div class="stack" id="stack">
-          <div class="slab" data-i="0"><div class="face"><span>01</span></div><div class="side"></div><div class="side r"></div></div>
-          <div class="slab" data-i="1"><div class="face"><span>02</span></div><div class="side"></div><div class="side r"></div></div>
-          <div class="slab" data-i="2"><div class="face"><span>03</span></div><div class="side"></div><div class="side r"></div></div>
-          <div class="slab" data-i="3"><div class="face"><span>04</span></div><div class="side"></div><div class="side r"></div></div>
-        </div>
-      </div>
-      <ol class="steps">
-        <li class="step" data-step="0"><span class="step-n">Paso 01</span><h3 class="step-t">Entender</h3><p class="step-d">Antes de hablar de contratos, entendemos su negocio y lo que está en juego.</p></li>
-        <li class="step" data-step="1"><span class="step-n">Paso 02</span><h3 class="step-t">Anticipar</h3><p class="step-d">Identificamos los riesgos antes de que se conviertan en problemas.</p></li>
-        <li class="step" data-step="2"><span class="step-n">Paso 03</span><h3 class="step-t">Estructurar</h3><p class="step-d">Convertimos su decisión en contratos y estructuras que protegen lo que construyó.</p></li>
-        <li class="step" data-step="3"><span class="step-n">Paso 04</span><h3 class="step-t">Acompañar</h3><p class="step-d">Ajustamos la estructura a cada nueva etapa del negocio.</p></li>
-      </ol>
-    </div>
-
-    <div class="metodo-foot">
-      <p class="metodo-quote reveal">“Usted decide. Nosotros trabajamos para que esa decisión lo proteja.”</p>
-      <ul class="pillars">
-        <li class="reveal">Seis áreas de práctica. Un mismo criterio jurídico.</li>
-        <li class="reveal" style="--d:.1s">Hemos estado del lado de quien decide.</li>
-        <li class="reveal" style="--d:.2s">Alcance, estrategia y honorarios definidos desde el inicio.</li>
-      </ul>
-    </div>
+    <ol class="pasos">
+      <li class="paso reveal"><span class="paso-n">01</span><h3 class="paso-t">Entender</h3><p class="paso-d">Antes de hablar de contratos, entendemos su negocio y lo que está en juego.</p></li>
+      <li class="paso reveal" style="--d:.08s"><span class="paso-n">02</span><h3 class="paso-t">Anticipar</h3><p class="paso-d">Identificamos los riesgos antes de que se conviertan en problemas.</p></li>
+      <li class="paso reveal" style="--d:.16s"><span class="paso-n">03</span><h3 class="paso-t">Estructurar</h3><p class="paso-d">Convertimos su decisión en contratos y estructuras que protegen lo que construyó.</p></li>
+      <li class="paso reveal" style="--d:.24s"><span class="paso-n">04</span><h3 class="paso-t">Acompañar</h3><p class="paso-d">Ajustamos la estructura a cada nueva etapa del negocio.</p></li>
+    </ol>
   </div>
 </section>
 
-<!-- ═══ IV. ETAPAS ═══ -->
-<section id="areas" class="s-card pad" data-clause="IV · Etapas">
+<!-- ═══ SECTORES ═══ -->
+<section id="sectores" class="s-crema pad" data-clause="Sectores">
   <div class="wrap">
-    <div class="etapas-head">
+    <div class="sectores-head">
       <div>
-        <div class="eyebrow reveal">IV · Ecosistema de práctica</div>
-        <h2 class="h-section split">Derecho para cada <em>etapa de su empresa.</em></h2>
+        <div class="eyebrow reveal">A quién servimos</div>
+        <h2 class="h-section split" style="margin-top:22px">Sectores que conocemos <em>desde adentro.</em></h2>
       </div>
-      <p class="lead reveal">Cada empresa enfrenta retos legales distintos según su tamaño y su momento. Acompañamos a quien constituye su primera sociedad, al grupo corporativo con operaciones complejas y a la empresa que está a punto de cambiar de manos.</p>
+      <figure class="foto-bn sectores-foto reveal" aria-hidden="true">
+        <img src="assets/img/metodologia-fondo.jpg" width="1672" height="941" alt="" loading="lazy">
+      </figure>
     </div>
-
-    <div class="etapas reveal" role="tablist" aria-label="Etapas de una empresa">
-      <div class="etapa active" role="tab" tabindex="0" aria-selected="true">
-        <img src="assets/img/areas-panel-0.jpg" alt="" loading="lazy">
-        <div class="etapa-top"><span class="n">01</span><span>Startups</span></div>
-        <div class="etapa-vert">Startups y emprendedores</div>
-        <div class="etapa-body">
-          <div class="etapa-title">Startups y emprendedores</div>
-          <p class="etapa-desc">Constituir bien su empresa desde el inicio reduce el riesgo de conflictos societarios costosos más adelante. Acompañamos a fundadores en cada decisión legal de los primeros años del negocio, antes de que se conviertan en un problema en la due diligence de su próxima ronda.</p>
-          <ul class="etapa-list">
-            <li>Constitución de sociedades y estructura inicial</li>
-            <li>Convenios entre socios y esquemas de vesting</li>
-            <li>Contratos fundacionales con proveedores y clientes</li>
-            <li>Primeros contratos laborales y políticas internas</li>
-            <li>Protección de marca y activos intangibles desde el día uno</li>
-            <li>Preparación legal para rondas de inversión</li>
-          </ul>
-        </div>
-      </div>
-      <div class="etapa" role="tab" tabindex="0" aria-selected="false">
-        <img src="assets/img/areas-panel-1.jpg" alt="" loading="lazy">
-        <div class="etapa-top"><span class="n">02</span><span>PyMEs</span></div>
-        <div class="etapa-vert">PyMEs y familiares</div>
-        <div class="etapa-body">
-          <div class="etapa-title">PyMEs y empresas familiares</div>
-          <p class="etapa-desc">Las empresas familiares y las PyMEs cargan con retos propios: sucesión sin resolver, gobierno corporativo informal y contratos que crecieron sin orden. Ponemos estructura donde hoy hay buena voluntad, para que el negocio pueda escalar.</p>
-          <ul class="etapa-list">
-            <li>Formalización de acuerdos entre familiares y socios</li>
-            <li>Planes de sucesión y protocolo familiar</li>
-            <li>Regularización de contratos laborales y de proveedores</li>
-            <li>Estructuración fiscal-corporativa del grupo</li>
-            <li>Cumplimiento normativo básico y protección de datos</li>
-            <li>Resolución de conflictos societarios internos</li>
-          </ul>
-        </div>
-      </div>
-      <div class="etapa" role="tab" tabindex="0" aria-selected="false">
-        <img src="assets/img/areas-panel-2.jpg" alt="" loading="lazy">
-        <div class="etapa-top"><span class="n">03</span><span>Corporativo</span></div>
-        <div class="etapa-vert">Corporativos y grupos</div>
-        <div class="etapa-body">
-          <div class="etapa-title">Corporativos y grupos empresariales</div>
-          <p class="etapa-desc">A mayor tamaño, mayor exposición legal. Diseñamos gobierno corporativo y gestionamos contratos complejos para grupos empresariales.</p>
-          <ul class="etapa-list">
-            <li>Gobierno corporativo: consejos, comités y políticas internas</li>
-            <li>Contratos comerciales de alto valor y negociaciones complejas</li>
-            <li>Cumplimiento regulatorio y prevención de lavado de dinero</li>
-            <li>Fusiones, adquisiciones y reestructuras corporativas</li>
-            <li>Auditorías legales</li>
-          </ul>
-        </div>
-      </div>
-      <div class="etapa" role="tab" tabindex="0" aria-selected="false">
-        <img src="assets/img/areas-panel-3.jpg" alt="" loading="lazy">
-        <div class="etapa-top"><span class="n">04</span><span>Transición</span></div>
-        <div class="etapa-vert">Empresas en transición</div>
-        <div class="etapa-body">
-          <div class="etapa-title">Empresas en transición</div>
-          <p class="etapa-desc">Una venta, la entrada de un nuevo socio o una reorganización cambian las reglas de la empresa. Las ordenamos antes de que cambien el negocio.</p>
-          <ul class="etapa-list">
-            <li>Due diligence de compra o de venta</li>
-            <li>Entrada de socios o inversionistas</li>
-            <li>Reestructuras corporativas</li>
-            <li>Integración de contratos y equipos después de la operación</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══ V. SECTORES ═══ -->
-<section id="sectores" class="s-crema pad" data-clause="V · Sectores">
-  <div class="wrap">
-    <div class="eyebrow reveal">V · A quién servimos</div>
-    <h2 class="h-section split" style="margin-top:22px;max-width:16ch">Sectores que conocemos <em>desde adentro.</em></h2>
-  </div>
-  <div class="sectores-banda" aria-hidden="true">
-    <img src="assets/img/metodologia-fondo.jpg" alt="" loading="lazy" data-parallax="0.18">
-  </div>
-  <div class="wrap">
     <div class="sectores-grid" data-carousel>
       <div class="sector reveal"><div class="sector-n">01</div><div class="sector-name">Retail y consumo</div><p class="sector-desc">Contratos con proveedores, locales comerciales y personal en punto de venta.</p></div>
       <div class="sector reveal" style="--d:.08s"><div class="sector-n">02</div><div class="sector-name">Logística, transporte y comercio exterior</div><p class="sector-desc">Contratos de transporte, flotillas y bodegas, con cumplimiento aduanero.</p></div>
@@ -511,8 +311,8 @@
   </div>
 </section>
 
-<!-- ═══ VI. EL SOCIO ═══ -->
-<section id="socio" class="s-card pad" data-clause="VI · El socio">
+<!-- ═══ EL SOCIO ═══ -->
+<section id="socio" class="s-card pad" data-clause="El socio">
   <div class="wrap socio-grid">
     <figure class="socio-photo" id="socioPhoto">
       <img src="assets/img/socio-fundador.jpg" width="1100" height="1100" alt="Retrato de Juan Carlos Ibarra Quezada, socio fundador de Ibarra Quezada Abogados" loading="lazy">
@@ -520,7 +320,7 @@
       <figcaption>Socio fundador</figcaption>
     </figure>
     <div class="socio-copy">
-      <div class="eyebrow reveal">VI · Sobre el socio</div>
+      <div class="eyebrow reveal">Sobre el socio</div>
       <h2 class="h-section split">Juan Carlos <em>Ibarra Quezada</em></h2>
       <div class="socio-role reveal">Socio fundador · Abogado corporativo y Legal Engineer</div>
       <p class="reveal">Juan Carlos trabajó años del lado de la empresa, en los departamentos legales de compañías internacionales de consumo y logística, al frente de un equipo legal en varios países de Latinoamérica. También colaboró con despachos internacionales en derecho corporativo, fusiones y adquisiciones.</p>
@@ -531,22 +331,15 @@
         <div>Gobierno corporativo y contratos comerciales</div>
         <div>Tecnología legal e inteligencia artificial aplicada al derecho</div>
       </div>
-      <div class="firma" id="firma" aria-hidden="true">
-        <div class="firma-line">
-          <svg viewBox="0 0 300 84" preserveAspectRatio="xMinYMid meet"><path id="firmaPath" d="M6 58 C 14 46, 22 26, 26 14 C 36 9, 50 8, 62 10 C 54 11, 48 13, 46 18 C 44 34, 41 50, 38 66 C 32 70, 24 71, 20 67 C 30 68, 44 67, 58 64 C 64 62, 68 54, 70 44 C 68 24, 86 10, 104 11 C 124 12, 135 28, 132 45 C 130 62, 114 72, 97 71 C 80 70, 68 58, 70 44 C 74 54, 92 52, 104 57 C 116 62, 124 70, 140 76 C 172 84, 210 70, 240 60 C 262 53, 280 52, 296 56"/></svg>
-          <div class="rule"></div>
-        </div>
-        <div class="firma-name">Firma · Socio fundador</div>
-      </div>
     </div>
   </div>
 </section>
 
-<!-- ═══ VII. PRIMER PASO ═══ -->
-<section id="contacto" class="contacto s-negro pad" data-clause="VII · Primer paso">
+<!-- ═══ PRIMER PASO ═══ -->
+<section id="contacto" class="contacto s-negro pad" data-clause="Primer paso">
   <div class="contacto-bg" aria-hidden="true"><img src="assets/img/contacto-fondo.jpg" alt="" loading="lazy" data-parallax="0.12"></div>
   <div class="wrap">
-    <div class="eyebrow reveal">VII · Primer paso</div>
+    <div class="eyebrow reveal">Primer paso</div>
     <h2 class="h-display split">Conversemos sobre su próxima <em>decisión.</em></h2>
     <p class="lead reveal">Cuéntenos qué está por firmar o decidir.</p>
     <div class="contacto-actions reveal">
@@ -590,6 +383,7 @@
           <li><a href="/gobierno-corporativo-cumplimiento/">Gobierno corporativo</a></li>
           <li><a href="/fusiones-adquisiciones/">M&amp;A</a></li>
           <li><a href="/automatizacion-legal/">Automatización legal</a></li>
+          <li><a href="/areas-de-practica/">Todas las áreas</a></li>
         </ul>
       </div>
       <div>
@@ -764,117 +558,6 @@ document.addEventListener('DOMContentLoaded', function() {
   });
 });
 
-// SERVICIOS
-const serviciosData = {
-  corporativo: {
-    eyebrow: 'Derecho corporativo',
-    title: 'Constitución y estructuración corporativa',
-    body: `
-      <p>La estructura legal de su empresa es la base sobre la que se construye todo lo demás: desde cómo se reparten utilidades hasta qué tan fácil es vender la empresa el día de mañana. Elegir bien desde el inicio reduce el riesgo de conflictos costosos después.</p>
-      <h4>¿Qué hacemos?</h4>
-      <ul class="modal-list">
-        <li>Constitución de sociedades (S.A. de C.V., S. de R.L. de C.V., SAPI de C.V.)</li>
-        <li>Diseño de estructura societaria y de grupo</li>
-        <li>Redacción de estatutos sociales y convenios entre socios</li>
-        <li>Apertura de cuentas, poderes y trámites ante RFC/SAT</li>
-        <li>Estructuración de holdings y subsidiarias</li>
-        <li>Reestructuras corporativas y cambios de denominación o razón social</li>
-      </ul>
-      <h4>Proceso</h4>
-      <p>Analizamos el modelo de negocio, los socios y los planes de crecimiento de su empresa para recomendar la figura societaria adecuada. Coordinamos el trámite completo ante notario y registro público, y entregamos la empresa lista para operar y facturar.</p>
-      <h4>Pactos de Socios</h4>
-      <p>Redactamos convenios entre accionistas que anticipan escenarios de salida, dilución, vesting y resolución de conflictos, para proteger la relación societaria antes de que se ponga a prueba.</p>
-      <div class="modal-cta"><a href="/derecho-corporativo/" class="btn-secondary" style="margin-right:auto">Ver página completa →</a><a href="#contacto" class="btn-primary" onclick="closeAllModals();openContacto();return false;"><span>Solicitar consulta →</span></a></div>
-    `
-  },
-  contratos: {
-    eyebrow: 'Contratos',
-    title: 'Contratos mercantiles y civiles',
-    body: `
-      <p>Un contrato bien redactado es la mejor defensa antes de que exista un conflicto, no la única esperanza después de que ya lo hay. Diseñamos documentos claros, equilibrados y ejecutables que reflejan cómo opera realmente su negocio.</p>
-      <h4>Tipos de contratos que manejamos</h4>
-      <ul class="modal-list">
-        <li>Contratos de prestación de servicios y de servicios u obras especializadas (art. 13 de la Ley Federal del Trabajo)</li>
-        <li>Contratos de compraventa y suministro</li>
-        <li>Acuerdos de distribución y representación comercial</li>
-        <li>Contratos de arrendamiento comercial e industrial</li>
-        <li>Licencias de uso de marca, tecnología y franquicias</li>
-        <li>Convenios de confidencialidad (NDA) y no competencia</li>
-        <li>Contratos de colaboración y joint venture</li>
-        <li>Términos y condiciones para plataformas digitales</li>
-      </ul>
-      <h4>Nuestro enfoque</h4>
-      <p>No usamos plantillas genéricas. Cada contrato refleja el equilibrio de poder en la relación comercial y el apetito de riesgo de su empresa. También revisamos y negociamos los contratos que terceros le presenten: ningún documento debería firmarse sin entenderlo del todo.</p>
-      <div class="modal-cta"><a href="/contratos-mercantiles/" class="btn-secondary" style="margin-right:auto">Ver página completa →</a><a href="#contacto" class="btn-primary" onclick="closeAllModals();openContacto();return false;"><span>Solicitar consulta →</span></a></div>
-    `
-  },
-  laboral: {
-    eyebrow: 'Consultoría laboral',
-    title: 'Consultoría y cumplimiento laboral',
-    body: `
-      <p>La relación laboral es una de las áreas de mayor exposición legal para cualquier empresa, y una de las que menos atención recibe hasta que llega un conflicto. Acompañamos a su empresa desde la contratación hasta la terminación.</p>
-      <h4>Servicios laborales</h4>
-      <ul class="modal-list">
-        <li>Redacción de contratos individuales y colectivos de trabajo</li>
-        <li>Reglamentos internos de trabajo y políticas de RH</li>
-        <li>Cumplimiento de la NOM-035 (riesgos psicosociales)</li>
-        <li>Esquemas de nómina y subcontratación especializada (REPSE)</li>
-        <li>Terminaciones laborales y liquidaciones con estrategia, documentación y prevención de riesgos</li>
-        <li>Auditorías laborales preventivas</li>
-        <li>Capacitación a equipos directivos y de RH</li>
-      </ul>
-      <h4>Prevención de Conflictos</h4>
-      <p>La mayoría de los conflictos laborales se evitan con documentación adecuada desde el primer día. Diseñamos procesos y expedientes que reducen la exposición de su empresa ante una eventual demanda, sin que la operación se detenga.</p>
-      <div class="modal-cta"><a href="/consultoria-laboral/" class="btn-secondary" style="margin-right:auto">Ver página completa →</a><a href="#contacto" class="btn-primary" onclick="closeAllModals();openContacto();return false;"><span>Solicitar consulta →</span></a></div>
-    `
-  },
-  gobierno: {
-    eyebrow: 'Regulatorio',
-    title: 'Gobierno corporativo y cumplimiento regulatorio',
-    body: `
-      <p>A medida que una empresa crece, también crecen sus obligaciones legales y regulatorias, y el costo de no tenerlas resueltas. Un buen gobierno corporativo protege a los socios, ordena la toma de decisiones y da certeza a inversionistas.</p>
-      <h4>Áreas de cumplimiento</h4>
-      <ul class="modal-list">
-        <li>Diseño de órganos de gobierno: consejo, comités, asambleas</li>
-        <li>Políticas de compliance y prevención de lavado de dinero (PLD)</li>
-        <li>Protección de datos personales (LFPDPPP)</li>
-        <li>Cumplimiento en contratación pública y con gobierno</li>
-        <li>Actas de asamblea y libros corporativos actualizados</li>
-        <li>Auditorías legales previas a inversión</li>
-      </ul>
-      <h4>Auditoría de Cumplimiento</h4>
-      <p>Realizamos auditorías preventivas que ponen sobre la mesa el riesgo regulatorio, particularmente antes de una ronda de inversión, una fusión o una expansión.</p>
-      <div class="modal-cta"><a href="/gobierno-corporativo-cumplimiento/" class="btn-secondary" style="margin-right:auto">Ver página completa →</a><a href="#contacto" class="btn-primary" onclick="closeAllModals();openContacto();return false;"><span>Solicitar consulta →</span></a></div>
-    `
-  },
-  ma: {
-    eyebrow: 'M&A',
-    title: 'Fusiones, adquisiciones y due diligence',
-    body: `
-      <p>Comprar, vender o fusionar una empresa implica riesgos que solo se detectan con una revisión legal exhaustiva: los que no se ven en el pitch deck, sino en los contratos. Acompañamos tanto a fundadores que buscan capital como a inversionistas que evalúan una operación.</p>
-      <h4>Servicios de M&A</h4>
-      <ul class="modal-list">
-        <li>Due diligence legal, corporativo y laboral</li>
-        <li>Estructuración de rondas de inversión y pactos de accionistas</li>
-        <li>Compraventa de empresas, activos y carteras de negocio</li>
-        <li>Contratos de joint venture y alianzas estratégicas</li>
-        <li>Reestructuras societarias previas a una transacción</li>
-        <li>Acompañamiento en expansión a nuevos mercados</li>
-      </ul>
-      <h4>Visión de negocio</h4>
-      <p>Entendemos que una transacción exitosa no es solo legalmente correcta, sino estratégicamente inteligente. Pensamos como founders y como inversionistas, no solo como abogados detrás de un contrato.</p>
-      <div class="modal-cta"><a href="/fusiones-adquisiciones/" class="btn-secondary" style="margin-right:auto">Ver página completa →</a><a href="#contacto" class="btn-primary" onclick="closeAllModals();openContacto();return false;"><span>Solicitar consulta →</span></a></div>
-    `
-  }
-};
-
-function openServicio(key) {
-  const data = serviciosData[key];
-  document.getElementById('modalEyebrow').textContent = data.eyebrow;
-  document.getElementById('modalTitle').textContent = data.title;
-  document.getElementById('modalBody').innerHTML = data.body;
-  showModal('modalServicio');
-}
 </script>
 </body>
 </html>
