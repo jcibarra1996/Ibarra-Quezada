@@ -1,6 +1,6 @@
 /* Ibarra Quezada Abogados: hoja de estilos compartida para artículos de Insights.
    Mismos tokens que la home (assets/css/home.css): blanco / gris #F5F5F4 / negro #141414,
-   terracota #C24A1A sobre claro y #D8551D sobre negro, Newsreader + Instrument Sans + IBM Plex Mono. */
+   terracota #C24A1A sobre claro y #D8551D sobre negro, Newsreader (titulares) + Instrument Sans (todo lo demás). */
 
 :root {
   --ink: #141414;
@@ -15,7 +15,6 @@
   --line-negro: rgba(255, 255, 255, 0.14);
   --f-display: 'Newsreader', Georgia, 'Times New Roman', serif;
   --f-body: 'Instrument Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
-  --f-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
 }
 
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; border-radius: 0; }
@@ -53,13 +52,13 @@ a { color: inherit; }
   padding: 80px 24px 104px;
 }
 .iq-breadcrumb {
-  font-family: var(--f-mono); font-size: 11.5px; letter-spacing: 0.06em;
+  font-family: var(--f-body); font-size: 11.5px; letter-spacing: 0.06em;
   color: var(--ink-muted); margin-bottom: 28px;
 }
 .iq-breadcrumb a { color: var(--ink-muted); text-decoration: none; }
 .iq-breadcrumb a:hover { color: var(--accent); }
 .iq-eyebrow {
-  font-family: var(--f-mono); font-size: 11.5px; font-weight: 500;
+  font-family: var(--f-body); font-size: 11.5px; font-weight: 600;
   letter-spacing: 0.14em; text-transform: uppercase;
   color: var(--ink-muted); margin-bottom: 22px;
   display: flex; align-items: center; gap: 12px;
@@ -129,7 +128,7 @@ footer {
 .footer-logo-img { height: 44px; width: auto; display: block; margin-bottom: 22px; }
 .footer-brand p { font-family: var(--f-display); font-style: italic; font-size: 19px; line-height: 1.4; color: var(--ink-muted-negro); }
 .footer-col-title {
-  font-family: var(--f-mono); font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+  font-family: var(--f-body); font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
   color: var(--accent-negro); margin-bottom: 20px;
 }
 .footer-links { list-style: none; display: flex; flex-direction: column; gap: 10px; }

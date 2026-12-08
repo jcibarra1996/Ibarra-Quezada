@@ -22,7 +22,6 @@
   --gris-negro: #B5B5B0;   /* texto secundario sobre negro */
   --f-display: 'Newsreader', Georgia, 'Times New Roman', serif;
   --f-body: 'Instrument Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
-  --f-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
 }
 
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; border-radius: 0; }
@@ -117,7 +116,7 @@ nav {
 /* BREADCRUMB */
 .practica-breadcrumb {
   padding: 128px 60px 0;
-  font-family: var(--f-mono); font-size: 11.5px; color: var(--gris-claro); font-weight: 400;
+  font-family: var(--f-body); font-size: 11.5px; color: var(--gris-claro); font-weight: 400;
   letter-spacing: 0.06em;
 }
 .practica-breadcrumb a { color: var(--gris); text-decoration: none; transition: color 0.3s; }
@@ -144,7 +143,7 @@ nav {
 }
 .practica-hero-inner { position: relative; z-index: 1; max-width: 760px; }
 .hero-eyebrow {
-  font-family: var(--f-mono); font-size: 11.5px; font-weight: 500;
+  font-family: var(--f-body); font-size: 11.5px; font-weight: 600;
   letter-spacing: 0.14em; text-transform: uppercase;
   color: var(--gris);
   margin-bottom: 28px;
@@ -223,7 +222,7 @@ nav {
 /* SECTION BASE: idéntico a la home */
 section { position: relative; }
 .section-label {
-  font-family: var(--f-mono); font-size: 11.5px; font-weight: 500;
+  font-family: var(--f-body); font-size: 11.5px; font-weight: 600;
   letter-spacing: 0.14em; text-transform: uppercase;
   color: var(--gris); margin-bottom: 22px;
   display: flex; align-items: center; gap: 12px;
@@ -326,7 +325,7 @@ section { position: relative; }
 .cliente-item { background: var(--blanco); padding: 40px 32px; transition: background 0.3s; }
 .cliente-item:hover { background: var(--crema); }
 .cliente-num {
-  font-family: var(--f-mono); font-weight: 400;
+  font-family: var(--f-body); font-weight: 400;
   font-size: 12px; letter-spacing: 0.08em; color: var(--dorado); margin-bottom: 16px;
 }
 .cliente-name {
@@ -409,7 +408,7 @@ section { position: relative; }
 .recurso-card:hover { border-color: var(--crema-oscura); background: var(--crema); }
 .recurso-card:hover::after { transform: scaleX(1); }
 .recurso-tag {
-  font-family: var(--f-mono); font-size: 11.5px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase;
+  font-family: var(--f-body); font-size: 11.5px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
   color: var(--gris); margin-bottom: 16px;
   display: flex; align-items: center; gap: 10px;
 }
@@ -456,7 +455,7 @@ footer {
   max-width: 30ch;
 }
 .footer-col-title {
-  font-family: var(--f-mono); font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+  font-family: var(--f-body); font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
   color: var(--dorado-palo); margin-bottom: 20px;
 }
 .footer-links { list-style: none; display: flex; flex-direction: column; gap: 10px; }
@@ -527,7 +526,7 @@ footer {
 .solucion-item { background: var(--blanco); padding: 40px 32px; transition: background 0.3s; }
 .solucion-item:hover { background: var(--crema); }
 .solucion-num {
-  font-family: var(--f-mono); font-weight: 400;
+  font-family: var(--f-body); font-weight: 400;
   font-size: 12px; letter-spacing: 0.08em; color: var(--dorado); margin-bottom: 16px;
 }
 .solucion-title {
@@ -566,7 +565,7 @@ footer {
 .forma-item { padding: 48px 36px; border-right: 1px solid rgba(255,255,255,0.12); }
 .forma-item:last-child { border-right: none; }
 .forma-eyebrow {
-  font-family: var(--f-mono); font-size: 11px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+  font-family: var(--f-body); font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
   color: var(--dorado-palo); margin-bottom: 16px;
 }
 .forma-name {
@@ -580,4 +579,15 @@ footer {
   .formas-grid { grid-template-columns: 1fr; }
   .forma-item { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.12); }
   .forma-item:last-child { border-bottom: none; }
+}
+
+/* HERO CON FOTO (páginas de campaña, p. ej. /asamblea-anual/) */
+.practica-hero h1 em { font-style: italic; color: var(--dorado); }
+.practica-hero-sub + .practica-hero-sub { margin-top: -20px; }
+.practica-hero.con-foto { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 4fr); gap: clamp(40px, 6vw, 96px); align-items: center; }
+.practica-hero-foto { position: relative; aspect-ratio: 3 / 4; overflow: hidden; background: var(--verde-oscuro); }
+.practica-hero-foto img { width: 100%; height: 100%; object-fit: cover; object-position: center; filter: grayscale(1) contrast(1.05); display: block; }
+@media (max-width: 900px) {
+  .practica-hero.con-foto { grid-template-columns: 1fr; }
+  .practica-hero-foto { aspect-ratio: 16 / 9; order: -1; }
 }

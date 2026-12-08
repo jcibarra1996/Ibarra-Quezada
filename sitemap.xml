@@ -28,5 +28,9 @@
     <loc>https://www.ibarraquezada.com/automatizacion-legal/</loc>
     <lastmod>2026-09-28</lastmod>
   </url>
+  <url>
+    <loc>https://www.ibarraquezada.com/asamblea-anual/</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
   <!-- Los artículos de /insights/ están en noindex mientras sean borradores; agregarlos aquí al publicarlos completos. -->
 </urlset>
