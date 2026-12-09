@@ -39,6 +39,10 @@
   <!-- Los artículos de /insights/ están en noindex mientras sean borradores; agregarlos aquí al publicarlos completos. -->
   <url>
     <loc>https://www.ibarraquezada.com/equipo/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
+  </url>
+  <url>
+    <loc>https://www.ibarraquezada.com/la-firma/</loc>
+    <lastmod>2026-12-09</lastmod>
   </url>
 </urlset>
