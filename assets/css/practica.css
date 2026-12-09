@@ -670,3 +670,33 @@ footer {
   .equipo-copy p { font-size: 15.5px; }
 }
 @media (max-width: 560px) { .equipo-areas { grid-template-columns: 1fr; } }
+
+/* ═══ LA FIRMA ═══ */
+.firma-intro { padding: 110px 60px 90px; background: var(--blanco); }
+.firma-intro-grid { display: grid; grid-template-columns: minmax(0,5fr) minmax(0,6fr); gap: clamp(40px,6vw,100px); align-items: start; }
+.firma-intro-grid .section-title { margin-top: 18px; }
+.firma-intro-text p { font-size: 17px; line-height: 1.7; color: var(--gris); }
+.firma-intro-text p + p { margin-top: 18px; }
+.firma-mision { margin: 80px 0 0; padding-top: 40px; border-top: 1px solid var(--crema-oscura); }
+.firma-mision p { font-family: var(--f-display); font-size: clamp(24px, 2.6vw, 34px); line-height: 1.3; color: var(--negro); max-width: 30ch; margin-top: 18px; }
+.section-valores { padding: 100px 60px; background: var(--crema); }
+.valores-grid { margin-top: 48px; display: grid; grid-template-columns: repeat(5, 1fr); border-top: 1px solid var(--crema-oscura); }
+.valor { padding: 28px 24px 8px 0; border-right: 1px solid var(--crema-oscura); padding-left: 24px; }
+.valor:first-child { padding-left: 0; }
+.valor:last-child { border-right: 0; }
+.valor-t { font-family: var(--f-display); font-size: 22px; color: var(--negro); margin-bottom: 10px; display: flex; gap: 10px; align-items: baseline; }
+.valor-t::before { content: ''; width: 6px; height: 6px; background: var(--dorado); flex-shrink: 0; transform: translateY(-4px); }
+.valor p { font-size: 14.5px; line-height: 1.6; color: var(--gris); }
+.section-oficina { padding: 90px 60px; background: var(--blanco); border-top: 1px solid var(--crema-oscura); }
+.oficina-grid { display: grid; grid-template-columns: minmax(0,5fr) minmax(0,6fr); gap: clamp(40px,6vw,100px); align-items: end; }
+.oficina-grid .section-title { margin-top: 18px; }
+.oficina-datos div { display: flex; justify-content: space-between; gap: 20px; padding: 16px 0; border-bottom: 1px solid var(--crema-oscura); font-size: 15px; }
+.oficina-datos span { color: var(--gris); }
+.oficina-datos a { color: var(--negro); text-decoration: none; border-bottom: 1px solid var(--dorado); }
+@media (max-width: 1000px) { .valores-grid { grid-template-columns: 1fr 1fr; } .valor { border-right: 0; padding-left: 0; border-bottom: 1px solid var(--crema-oscura); padding-bottom: 20px; } }
+@media (max-width: 900px) {
+  .firma-intro, .section-valores, .section-oficina { padding: 72px 24px; }
+  .firma-intro-grid, .oficina-grid { grid-template-columns: 1fr; gap: 28px; }
+  .firma-mision { margin-top: 56px; }
+}
+@media (max-width: 560px) { .valores-grid { grid-template-columns: 1fr; } .oficina-datos div { flex-direction: column; gap: 4px; } }
