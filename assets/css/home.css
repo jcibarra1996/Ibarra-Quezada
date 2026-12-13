@@ -555,3 +555,18 @@ footer.site-footer { padding: 72px 0 28px; border-top: 1px solid var(--line-negr
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; transition-delay: 0s !important; scroll-behavior: auto !important; }
   .js .reveal, .js .split .w > span { opacity: 1; transform: none; }
 }
+
+/* Cómo revisamos y asamblea anual (inicio) */
+.rev-grid, .asam-grid { display: grid; gap: 48px; align-items: center; }
+@media (min-width: 960px) { .rev-grid { grid-template-columns: 5fr 6fr; gap: 80px; } .asam-grid { grid-template-columns: 5fr 6fr; gap: 80px; align-items: start; } }
+.rev-grid .lead, .asam-grid .lead { margin: 24px 0 32px; }
+.rev-hoja { margin: 0; background: #fff; border: 1px solid var(--line-crema); padding: 36px 36px 28px; font-family: var(--f-display); font-size: 17px; line-height: 1.6; box-shadow: 0 24px 48px -28px rgba(17,17,17,.35); }
+.rev-hoja p { margin: 0 0 14px; }
+.rev-hoja .rev-tipo { font-family: var(--f-body); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 20px; }
+.rev-hoja mark { background: rgba(194,74,26,.12); color: inherit; border-bottom: 2px solid var(--accent); padding: 0 2px; }
+.rev-hoja .rev-nota { font-family: var(--f-body); font-size: 14px; line-height: 1.5; color: var(--ink); border-left: 2px solid var(--accent); padding: 4px 0 4px 14px; margin: 0 0 24px; }
+.rev-hoja .rev-nota b { display: inline-flex; align-items: center; gap: 8px; margin-right: 8px; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+.rev-hoja .rev-nota b::before { content: ''; width: 7px; height: 7px; background: var(--accent); }
+.asam-texto { color: var(--ink-muted); margin: 0 0 32px; }
+.asam-acciones { display: flex; flex-wrap: wrap; gap: 12px; }
+@media (max-width: 600px) { .rev-hoja { padding: 24px 20px 12px; font-size: 16px; } }
